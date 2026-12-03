@@ -1,5 +1,25 @@
+Host ssh.*.scalingo.com
+  KexAlgorithms curve25519-sha256,curve25519-sha256@libssh.org
+
+Host *
+  KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512
+
+Host pikvm
+  HostName pikvm.tail30fe5f.ts.net
+  User root
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
+
+Host pikvm-lan
+  HostName 192.168.1.248
+  User root
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
+
+Host orca-ovh-vps4
+  User core
+
 Host *
   AddKeysToAgent yes
   UseKeychain yes
   IdentityFile ~/.ssh/id_ed25519
-  IdentityFile ~/.ssh/id_ed25519_posthog
